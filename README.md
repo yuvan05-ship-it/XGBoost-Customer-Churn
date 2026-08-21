@@ -73,7 +73,7 @@ customer-churn-prediction/
 ├── data/
 │   └── (dataset — see Dataset section for download link)
 ├── notebooks/
-│   └── churn_prediction.ipynb
+│   └── xgboost-customer-churn.ipynb
 └── images/
     ├── churn_distribution.png
     ├── roc_curve.png
