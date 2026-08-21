@@ -54,7 +54,7 @@ at a workable level.
   reduce churn risk.
 - High monthly charges combined with short tenure is a strong risk signal.
 
-![Churn Distribution](images/churn_distribution.png)
+![Churn Distribution](image/Predicted_Churn.png)
 ![ROC Curve](image/Roc_curve.png)
 ![Confusion Matrix](image/confusion_matrix.png)
 ![SHAP Summary](image/shap_summary.png)
