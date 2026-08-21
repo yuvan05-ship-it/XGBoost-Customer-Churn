@@ -84,7 +84,7 @@ customer-churn-prediction/
 ## How to Run
 
 ```bash
-git clone https://github.com/yuvan05-ship-it/XGBoost-Customer-Churn
+git clone https://github.com/yuvan05-ship-it/XGBoost-Customer-Churn.git
 cd customer-churn-prediction
 pip install -r requirements.txt
 jupyter notebook notebooks/churn_prediction.ipynb
