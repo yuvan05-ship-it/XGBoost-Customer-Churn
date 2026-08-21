@@ -55,7 +55,7 @@ at a workable level.
 - High monthly charges combined with short tenure is a strong risk signal.
 
 ![Churn Distribution](images/churn_distribution.png)
-![ROC Curve](images/roc_curve.png)
+![ROC Curve](image/Roc_curve.png)
 ![Confusion Matrix](image/confusion_matrix.png)
 ![SHAP Summary](image/shap_summary.png)
 
