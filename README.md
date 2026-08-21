@@ -57,7 +57,7 @@ at a workable level.
 ![Churn Distribution](images/churn_distribution.png)
 ![ROC Curve](images/roc_curve.png)
 ![Confusion Matrix](images/confusion_matrix.png)
-![SHAP Summary](images/shap_summary.png)
+![SHAP Summary](image/shap_summary.png)
 
 ## Tech Stack
 
